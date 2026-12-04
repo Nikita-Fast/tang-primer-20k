@@ -4,19 +4,19 @@ module tb_top;
 
     localparam BIT_PERIOD = 8680;
 
-    reg clk;
-    reg rst_n;
-    reg rx;
+    reg        clk;
+    reg        rst_n;
+    reg        rx;
     // если нужно вместо Z увидеть подтяжку к 3.3 V, то заменить wire на tri1
     wire [7:0] pmod_pins;
     wire [5:0] leds;
 
     top dut (
-        .clk(clk),
-        .rst_n(rst_n),
-        .rx(rx),
+        .clk      (clk),
+        .rst_n    (rst_n),
+        .rx       (rx),
         .pmod_pins(pmod_pins),
-        .leds(leds)
+        .leds     (leds)
     );
 
     task send_byte;
@@ -48,7 +48,7 @@ module tb_top;
         $dumpfile("wave.vcd");
         $dumpvars(0, tb_top);
 
-        rx = 1;
+        rx    = 1;
         rst_n = 0;
         #100;
 
