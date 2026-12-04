@@ -1,0 +1,56 @@
+# ==========================================
+# Gowin EDA (FPGA Designer)
+# ==========================================
+impl/
+*.gprj.user
+*.fs
+*.bin
+*.posp
+*.rpt
+*.rpt.html
+*.rpt.xml
+*.log
+*.pin
+*.vg
+*.vo
+*.sdf
+*.sdo
+*.tr
+*.twr
+*.place
+*.route
+*.routed
+*.pack
+*.cst.bak
+*.sdc.bak
+
+# ==========================================
+# Симуляция (Icarus Verilog, Verilator, ModelSim, GTKWave)
+# ==========================================
+obj_dir/
+work/
+transcript
+vsim.wlf
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.ghw
+*.vvp
+*.gtkw
+
+# ==========================================
+# Логические анализаторы (GAO - Gowin Analyzer Oscilloscope)
+# ==========================================
+*.rao.bak
+*.gsc
+
+# ==========================================
+# Системные и IDE файлы
+# ==========================================
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+.idea/
