@@ -52,5 +52,11 @@ vsim.wlf
 Thumbs.db
 *.swp
 *~
-.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
 .idea/
+.venv/
+__pycache__/
+*.py[cod]
